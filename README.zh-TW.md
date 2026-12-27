@@ -159,13 +159,7 @@ docs/          截圖、技術說明、部署說明、SEO 文件
 
 ![棋牌客戶端 設定](docs/screenshots/08-settings.png)
 
-### 儲值介面
 
-![棋牌客戶端 儲值](docs/screenshots/09-recharge.png)
-
-### 銀行
-
-![棋牌客戶端 銀行](docs/screenshots/10-bank.png)
 
 ### 郵件
 
@@ -183,9 +177,7 @@ docs/          截圖、技術說明、部署說明、SEO 文件
 
 ![棋牌後台 機器人設定](docs/screenshots/14-admin-robots.png)
 
-### 後台提現管理
 
-![棋牌後台 提現管理](docs/screenshots/15-admin-withdrawals.png)
 
 
 
