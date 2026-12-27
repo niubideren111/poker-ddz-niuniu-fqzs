@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>棋牌游戏源码技术仓库｜斗地主 / 百人牛牛 / 飞禽走兽｜Cocos2d-x + Erlang + MySQL</title>
+<meta name="description" content="棋牌游戏源码技术仓库：斗地主源码、百人牛牛源码、飞禽走兽源码，Cocos2d-x Lua 安卓客户端、Erlang/OTP 游戏服务端、MySQL 数据库、Node.js 运营后台。适合学习、二次开发、私有化部署与商业授权。Telegram: @fox_lovemyself">
+<meta name="keywords" content="棋牌游戏源码,斗地主源码,百人牛牛源码,飞禽走兽源码,Cocos2d-x,Lua,Erlang,OTP,MySQL,Node.js,游戏服务端,棋牌后台,源码学习,二次开发,私有化部署,Poker game source code,DouDiZhu source code,Hundred Cattle source code,FQZS source code,Erlang game server,game server source code">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://niubideren111.github.io/poker-ddz-niuniu-fqzs/">
+<link rel="alternate" hreflang="zh-CN" href="https://niubideren111.github.io/poker-ddz-niuniu-fqzs/?lang=zh-CN">
+<link rel="alternate" hreflang="zh-TW" href="https://niubideren111.github.io/poker-ddz-niuniu-fqzs/?lang=zh-TW">
+<link rel="alternate" hreflang="en" href="https://niubideren111.github.io/poker-ddz-niuniu-fqzs/?lang=en">
+<link rel="alternate" hreflang="x-default" href="https://niubideren111.github.io/poker-ddz-niuniu-fqzs/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="棋牌游戏源码技术仓库｜斗地主 / 百人牛牛 / 飞禽走兽">
+<meta property="og:description" content="Cocos2d-x Lua + Erlang/OTP + MySQL + Node.js；斗地主、百人牛牛、飞禽走兽源码、模块说明、部署文档与截图。">
+<meta property="og:url" content="https://niubideren111.github.io/poker-ddz-niuniu-fqzs/">
+<meta property="og:image" content="https://niubideren111.github.io/poker-ddz-niuniu-fqzs/screenshots/01-system-lobby.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="棋牌游戏源码技术仓库｜斗地主 / 百人牛牛 / 飞禽走兽">
+<meta name="twitter:description" content="Cocos2d-x Lua + Erlang/OTP + MySQL + Node.js；适合学习、二次开发、私有化部署与商业授权。">
+<meta name="twitter:image" content="https://niubideren111.github.io/poker-ddz-niuniu-fqzs/screenshots/01-system-lobby.png">
+<style>
+:root{--bg:#0d1117;--panel:#111b2e;--line:#263b5c;--text:#e6edf7;--muted:#9fb0c8;--cyan:#42d6ff;--green:#60e0a5;--orange:#ffb45c}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif}header{border-bottom:1px solid var(--line);background:radial-gradient(circle at 20% 0,#14304a,#0b1320 60%)}h1{font-size:30px;margin:0 0 8px}h2{margin:32px 0 12px;color:var(--cyan);font-size:22px}h3{margin:20px 0 8px;color:#fff}.wrap{max-width:1100px;margin:auto;padding:0 22px}.top{padding:28px 0 22px}.tag{color:var(--green);font-weight:700}.lang{display:flex;gap:8px;padding:12px 0;flex-wrap:wrap}.lang button{background:#17253c;color:#fff;border:1px solid var(--line);border-radius:20px;padding:6px 14px;cursor:pointer}.lang button.on{background:var(--cyan);color:#03111a;font-weight:700}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px}.card b{color:var(--green)}code,pre{font-family:Consolas,monospace}pre{background:#0a1220;border:1px solid var(--line);border-radius:10px;padding:16px;overflow:auto;color:#c5e7ff}.shot-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}.shot-grid img{width:100%;border-radius:10px;border:1px solid var(--line);display:block}.contact{background:#101a2b;border:1px solid var(--line);border-radius:10px;padding:16px;margin:16px 0}.contact a{color:var(--cyan)}.warn{border-left:4px solid var(--orange);background:#1b2332;padding:10px 14px;margin:14px 0}footer{border-top:1px solid var(--line);margin-top:36px;padding:24px 0 44px;color:var(--muted);font-size:13px}.langblock{display:none}.langblock.on{display:block}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"SoftwareSourceCode",
+  "name":"Poker Game Source Code - DouDiZhu, Hundred Cattle, Birds and Animals",
+  "description":"棋牌游戏源码技术仓库：斗地主源码、百人牛牛源码、飞禽走兽源码，Cocos2d-x Lua + Erlang/OTP + MySQL + Node.js 运营后台。",
+  "codeRepository":"https://github.com/niubideren111/poker-ddz-niuniu-fqzs",
+  "programmingLanguage":["Lua","Erlang","JavaScript","C++"],
+  "runtimePlatform":"Android / Linux",
+  "author":{"@type":"Organization","name":"Poker Game Source Code","sameAs":"https://t.me/fox_lovemyself"},
+  "inLanguage":["zh-CN","zh-TW","en"]
+}
+</script>
+</head>
+<body>
+<header><div class="wrap top">
+<h1>棋牌游戏源码技术仓库</h1>
+<div class="tag">斗地主 / 百人牛牛 / 飞禽走兽 · Cocos2d-x Lua + Erlang/OTP + MySQL + Node.js</div>
+<p>从源码结构看棋牌游戏：客户端、网关、房间、牌桌、机器人、数据库和运营后台。</p>
+</div></header>
+<main class="wrap">
+<div class="lang"><button data-lang="zh-CN" class="on">简体中文</button><button data-lang="zh-TW">繁體中文</button><button data-lang="en">English</button></div>
+
+<div class="langblock on" data-lang="zh-CN">
+<h2>为什么是这套源码</h2>
+<div class="grid">
+<div class="card"><b>客户端</b><br>Cocos2d-x 3.12 + Lua，登录、大厅、斗地主、牛牛、飞禽走兽、充值、银行、邮件、客服。</div>
+<div class="card"><b>服务端</b><br>Erlang/OTP 18.3，网关、中心节点、游戏服、房间、牌桌、机器人、MySQL。</div>
+<div class="card"><b>后台</b><br>Node.js 16 + 原生 HTML/JS，用户、充值订单、提现流程、保留、利润、在线、牌局、机器人。</div>
+<div class="card"><b>文档</b><br>源码结构、部署步骤、数据库、机器人配置和产品截图。</div>
+</div>
+<div class="contact"><b>Telegram：</b><a href="https://t.me/fox_lovemyself" rel="nofollow">@fox_lovemyself</a><br><b>仓库：</b><a href="https://github.com/niubideren111/poker-ddz-niuniu-fqzs">github.com/niubideren111/poker-ddz-niuniu-fqzs</a></div>
+<h2>系统截图</h2>
+<div class="shot-grid">
+<img src="screenshots/01-system-lobby.png" alt="棋牌游戏源码 大厅"><img src="screenshots/02-ddz-table.png" alt="斗地主源码 牌桌"><img src="screenshots/03-ddz-result.png" alt="斗地主源码 结算"><img src="screenshots/04-cattle-4x-bet.png" alt="百人牛牛源码 下注"><img src="screenshots/05-cattle-4x-play.png" alt="百人牛牛源码 牌桌"><img src="screenshots/06-fqzs-bet.png" alt="飞禽走兽源码 下注"><img src="screenshots/07-fqzs-result.png" alt="飞禽走兽源码 开奖"><img src="screenshots/08-settings.png" alt="棋牌客户端 设置"><img src="screenshots/09-recharge.png" alt="棋牌客户端 充值"><img src="screenshots/10-bank.png" alt="棋牌客户端 银行"><img src="screenshots/11-mail.png" alt="棋牌客户端 邮件"><img src="screenshots/12-customer-service.png" alt="棋牌客户端 客服"><img src="screenshots/13-admin-rounds.png" alt="棋牌后台 牌局查询"><img src="screenshots/14-admin-robots.png" alt="棋牌后台 机器人配置"><img src="screenshots/15-admin-withdrawals.png" alt="棋牌后台 提现管理">
+</div>
+<p><b>Telegram：</b><a href="https://t.me/fox_lovemyself" rel="nofollow">@fox_lovemyself</a></p>
+<h2>源码结构</h2>
+<pre>client/   Cocos2d-x 3.12 Lua 安卓客户端
+server/   Erlang/OTP 游戏服务端
+database/ MySQL 主库和日志库
+houtai/   Node.js 运营后台
+docs/     截图、技术说明、部署说明、SEO</pre>
+<div class="warn">仅用于学习、技术研究、演示与合规项目开发；不提供真实货币充值、提现或赌博服务。商业使用请取得授权并遵守当地法律。</div>
+</div>
+
+<div class="langblock" data-lang="zh-TW">
+<h2>為什麼是這套原始碼</h2>
+<p>Cocos2d-x 3.12 + Lua 客戶端、Erlang/OTP 18.3 遊戲伺服器、MySQL、Node.js 營運後台，包含鬥地主、百人牛牛、飛禽走獸三款遊戲與部署文件。</p>
+<div class="contact"><b>Telegram：</b><a href="https://t.me/fox_lovemyself" rel="nofollow">@fox_lovemyself</a><br><b>倉庫：</b><a href="https://github.com/niubideren111/poker-ddz-niuniu-fqzs">poker-ddz-niuniu-fqzs</a></div>
+<div class="shot-grid"><img src="screenshots/01-system-lobby.png" alt="棋牌遊戲原始碼"><img src="screenshots/03-ddz-result.png" alt="鬥地主原始碼"><img src="screenshots/04-cattle-4x-bet.png" alt="百人牛牛原始碼"><img src="screenshots/06-fqzs-bet.png" alt="飛禽走獸原始碼"></div>
+<div class="warn">僅供學習、技術研究與合規開發，不提供真實貨幣儲值、提現或賭博服務。</div>
+</div>
+
+<div class="langblock" data-lang="en">
+<h2>Why This Source Repository</h2>
+<p>Cocos2d-x 3.12 + Lua client, Erlang/OTP 18.3 game server, MySQL database, and Node.js admin panel. Includes DouDiZhu, Hundred Cattle, Birds and Animals, deployment docs, and system screenshots.</p>
+<div class="contact"><b>Telegram:</b> <a href="https://t.me/fox_lovemyself" rel="nofollow">@fox_lovemyself</a><br><b>Repository:</b> <a href="https://github.com/niubideren111/poker-ddz-niuniu-fqzs">github.com/niubideren111/poker-ddz-niuniu-fqzs</a></div>
+<div class="shot-grid"><img src="screenshots/01-system-lobby.png" alt="Card game source lobby"><img src="screenshots/03-ddz-result.png" alt="DouDiZhu source result"><img src="screenshots/04-cattle-4x-bet.png" alt="Hundred Cattle source"><img src="screenshots/06-fqzs-bet.png" alt="FQZS source"></div>
+<div class="warn">For learning, technical research, demonstrations, and compliant development only. No real-money recharge, withdrawal, or gambling service is provided.</div>
+</div>
+
+<h2>Repository / Download</h2>
+<p><a href="https://github.com/niubideren111/poker-ddz-niuniu-fqzs">GitHub Repository</a> · <a href="https://github.com/niubideren111/poker-ddz-niuniu-fqzs/releases">Releases</a> · <a href="https://github.com/niubideren111/poker-ddz-niuniu-fqzs/blob/main/README.md">README</a></p>
+<footer><div class="wrap">Poker Game Source Code · DouDiZhu / Hundred Cattle / Birds and Animals · Telegram: @fox_lovemyself</div></footer>
+</main>
+<script>
+const btns=document.querySelectorAll('.lang button'),blocks=document.querySelectorAll('.langblock');
+function setLang(l){btns.forEach(b=>b.classList.toggle('on',b.dataset.lang===l));blocks.forEach(b=>b.classList.toggle('on',b.dataset.lang===l));document.documentElement.lang=l;try{history.replaceState(null,'','?lang='+encodeURIComponent(l))}catch(e){}}
+btns.forEach(b=>b.onclick=()=>setLang(b.dataset.lang));
+const q=new URLSearchParams(location.search).get('lang');if(q&&['zh-CN','zh-TW','en'].includes(q))setLang(q);
+</script>
+</body></html>

@@ -1,0 +1,10 @@
+{
+  "name": "Poker Game Source Code - DouDiZhu / Hundred Cattle / FQZS",
+  "short_name": "Poker Source",
+  "description": "棋牌游戏源码技术仓库：斗地主、百人牛牛、飞禽走兽源码，Cocos2d-x Lua + Erlang + MySQL + Node.js 后台",
+  "lang": "zh-CN",
+  "start_url": "/poker-ddz-niuniu-fqzs/",
+  "display": "standalone",
+  "background_color": "#0d1117",
+  "theme_color": "#14304a"
+}
