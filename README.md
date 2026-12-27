@@ -154,51 +154,30 @@ docs/                       截图、技术说明、部署说明、SEO 文件
 
 ### 主大厅
 
-![棋牌游戏源码 主大厅](docs/screenshots/01-system-lobby.png)
+![棋牌游戏源码 主大厅](docs/screenshots/1111.png)
 
 ### 斗地主牌桌
 
-![斗地主源码 牌桌](docs/screenshots/02-ddz-table.png)
+![斗地主源码 牌桌](docs/screenshots/3333.png)
 
 ### 斗地主结算
 
-![斗地主源码 结算](docs/screenshots/03-ddz-result.png)
+![斗地主源码 结算](docs/screenshots/4444.png)
 
 ### 百人牛牛 4 倍场下注
 
-![百人牛牛源码 下注](docs/screenshots/04-cattle-4x-bet.png)
+![百人牛牛源码 下注](docs/screenshots/2222.png)
 
 ### 百人牛牛牌桌
 
-![百人牛牛源码 牌桌](docs/screenshots/05-cattle-4x-play.png)
+![百人牛牛源码 牌桌](docs/screenshots/5555.png)
 
 ### 飞禽走兽下注
 
-![飞禽走兽源码 下注](docs/screenshots/06-fqzs-bet.png)
+![飞禽走兽源码 下注](docs/screenshots/666666.png)
 
-### 飞禽走兽开奖
 
-![飞禽走兽源码 开奖](docs/screenshots/07-fqzs-result.png)
 
-### 系统设置
-
-![棋牌客户端 设置](docs/screenshots/08-settings.png)
-
-### 充值界面
-
-![棋牌客户端 充值](docs/screenshots/09-recharge.png)
-
-### 银行
-
-![棋牌客户端 银行](docs/screenshots/10-bank.png)
-
-### 邮件
-
-![棋牌客户端 邮件](docs/screenshots/11-mail.png)
-
-### 客服
-
-![棋牌客户端 客服](docs/screenshots/12-customer-service.png)
 
 ### 后台牌局查询
 
