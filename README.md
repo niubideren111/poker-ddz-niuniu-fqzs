@@ -208,9 +208,7 @@ docs/                       截图、技术说明、部署说明、SEO 文件
 
 ![棋牌后台 机器人配置](docs/screenshots/14-admin-robots.png)
 
-### 后台提现管理
 
-![棋牌后台 提现管理](docs/screenshots/15-admin-withdrawals.png)
 
 
 
