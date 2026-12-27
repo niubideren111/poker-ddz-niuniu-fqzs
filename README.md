@@ -158,7 +158,7 @@ docs/                       截图、技术说明、部署说明、SEO 文件
 
 ### 斗地主牌桌
 
-![斗地主源码 牌桌](docs/assets/Screenshots/3333.png)
+![斗地主源码 牌桌](docs/assets/Screenshots/333333.png)
 
 ### 斗地主结算
 
