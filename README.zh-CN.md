@@ -165,9 +165,7 @@ docs/                       截图、技术说明、部署说明、SEO 文件
 
 ![斗地主源码 结算](docs/screenshots/03-ddz-result.png)
 
-### 百人牛牛 4 倍场下注
 
-![百人牛牛源码 下注](docs/screenshots/04-cattle-4x-bet.png)
 
 ### 百人牛牛牌桌
 
@@ -193,9 +191,6 @@ docs/                       截图、技术说明、部署说明、SEO 文件
 
 ![棋牌客户端 银行](docs/screenshots/10-bank.png)
 
-### 邮件
-
-![棋牌客户端 邮件](docs/screenshots/11-mail.png)
 
 ### 客服
 
@@ -209,11 +204,7 @@ docs/                       截图、技术说明、部署说明、SEO 文件
 
 ![棋牌后台 机器人配置](docs/screenshots/14-admin-robots.png)
 
-### 后台提现管理
 
-![棋牌后台 提现管理](docs/screenshots/15-admin-withdrawals.png)
-
-Telegram：**@fox_lovemyself**
 
 ## 08 / 开发与部署环境
 
