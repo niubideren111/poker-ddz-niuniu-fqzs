@@ -154,27 +154,27 @@ docs/                       截图、技术说明、部署说明、SEO 文件
 
 ### 主大厅
 
-![棋牌游戏源码 主大厅](docs/screenshots/1111.png)
+![棋牌游戏源码 主大厅](docs/assets/Screenshots/1111.png)
 
 ### 斗地主牌桌
 
-![斗地主源码 牌桌](docs/screenshots/3333.png)
+![斗地主源码 牌桌](docs/assets/Screenshots/3333.png)
 
 ### 斗地主结算
 
-![斗地主源码 结算](docs/screenshots/4444.png)
+![斗地主源码 结算](docs/assets/Screenshots/4444.png)
 
 ### 百人牛牛 4 倍场下注
 
-![百人牛牛源码 下注](docs/screenshots/2222.png)
+![百人牛牛源码 下注](docs/assets/Screenshots/2222.png)
 
 ### 百人牛牛牌桌
 
-![百人牛牛源码 牌桌](docs/screenshots/5555.png)
+![百人牛牛源码 牌桌]docs/assets/Screenshots/5555.png)
 
 ### 飞禽走兽下注
 
-![飞禽走兽源码 下注](docs/screenshots/666666.png)
+![飞禽走兽源码 下注](docs/assets/Screenshots/666666.png)
 
 
 
